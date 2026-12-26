@@ -1,0 +1,14 @@
+{
+  "home": "https://example-shop.tld/",
+  "cart": "https://example-shop.tld/cart",
+  "checkout": "https://example-shop.tld/checkout",
+  "sel": {
+    "name": "input[name='cardname'], #cardname, input[autocomplete='cc-name']",
+    "pan": "input[name='cardnumber'], #cardnumber, input[autocomplete='cc-number']",
+    "exp": "input[name='expiry'], #expiry, input[autocomplete='cc-exp']",
+    "cvv": "input[name='cvv'], #cvv, input[autocomplete='cc-csc']",
+    "zip": "input[name='zip'], #zip, input[autocomplete='postal-code']",
+    "submit": "button[type='submit'], #pay",
+    "success": ".order-confirm, .success, [data-success]"
+  }
+}

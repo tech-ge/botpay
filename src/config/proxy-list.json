@@ -1,0 +1,5 @@
+{
+  "US": ["http://user:pass@gw.us.resi.example:8000"],
+  "GB": ["http://user:pass@gw.gb.resi.example:8000"],
+  "CA": ["http://user:pass@gw.ca.resi.example:8000"]
+}
